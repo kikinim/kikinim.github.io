@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 · doyulsw 자산관리</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", "Malgun Gothic", sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  a { color: #1a5fd0; }
+  .en { color: #555; font-size: .95rem; border-top: 1px solid #ddd; margin-top: 40px; padding-top: 16px; }
+</style>
+</head>
+<body>
+<h1>개인정보처리방침</h1>
+<p>시행일: 2026년 12월 1일 · 대상: doyulsw 자산관리 앱 (Windows PC, Android)</p>
+
+<h2>1. 수집하는 정보</h2>
+<p>이 앱은 개발자에게 어떤 개인정보도 보내지 않습니다. 사용자가 입력하거나 가져온 자산·지출 기록과 캡처는
+사용자 본인의 PC와 휴대폰에만 저장됩니다. 개발자가 운영하는 서버는 없습니다.</p>
+
+<h2>2. Google 사용자 데이터 사용</h2>
+<p>사용자가 "집 밖에서 보낸 캡처 받기"를 연결하면, 앱은 Google 드라이브 범위
+<code>https://www.googleapis.com/auth/drive.appdata</code> 하나만 요청합니다.</p>
+<ul>
+  <li>이 범위로는 드라이브의 <strong>앱 전용 숨김 폴더(appDataFolder)</strong>만 읽고 쓸 수 있습니다. 사용자의 다른 드라이브 파일은 볼 수도, 바꿀 수도 없습니다.</li>
+  <li>휴대폰은 캡처를 PC와 짝을 맺을 때 만든 키로 <strong>암호화한 뒤</strong> 이 폴더에 올립니다. Google이나 개발자는 내용을 읽을 수 없습니다.</li>
+  <li>PC 앱은 이 파일을 내려받아 처리한 뒤 <strong>즉시 삭제</strong>합니다.</li>
+  <li>Google에서 받은 인증 토큰은 사용자의 PC와 휴대폰에만 저장되며 다른 곳으로 전송되지 않습니다.</li>
+  <li>Google 사용자 데이터를 제3자에게 제공·판매하거나 광고에 쓰지 않으며, AI 모델 학습에도 쓰지 않습니다.</li>
+</ul>
+<p>이 앱의 Google API 데이터 사용은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>(제한적 사용 요건 포함)을 따릅니다.</p>
+
+<h2>3. 보관과 삭제</h2>
+<p>드라이브의 앱 전용 폴더에는 PC가 가져가기 전까지만 파일이 남습니다. 사용자는 앱 설정에서 연결을 끊거나,
+<a href="https://myaccount.google.com/permissions">Google 계정 &gt; 타사 앱 액세스</a>에서 권한을 언제든 취소할 수 있으며,
+취소하면 앱 전용 폴더의 데이터도 함께 정리할 수 있습니다. 기기에 저장된 데이터는 앱을 지우면 삭제됩니다.</p>
+
+<h2>4. 문의</h2>
+<p>문의는 Google 동의 화면에 표시된 지원 이메일로 보내 주세요.</p>
+
+<div class="en">
+<p><strong>Summary (English).</strong> This personal asset-manager app sends no personal data to the developer and has no server.
+When the user connects off-home capture delivery, the app requests only the Google Drive scope
+<code>drive.appdata</code>, which grants access solely to the app's hidden appDataFolder in the user's own Drive.
+The phone encrypts each capture with a key shared only with the user's paired PC, uploads it there, and the PC downloads,
+processes and deletes it. OAuth tokens stay on the user's devices. Google user data is not shared, sold, used for advertising,
+or used to train AI models. Use of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+including the Limited Use requirements. Access can be revoked at any time at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+</div>
+</body>
+</html>
